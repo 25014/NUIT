@@ -1,0 +1,383 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: #f3f6f8;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* En-tête et navigation entre les 3 pages */
+.site-header {
+    background: linear-gradient(135deg, #134e5e, #195f73);
+    color: #ffffff;
+    padding: 1.4rem 1rem;
+}
+
+.header-inner {
+    max-width: 1020px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.site-header h1 {
+    font-size: 1.9rem;
+    letter-spacing: 0.04em;
+}
+
+.subtitle {
+    margin-top: 0.2rem;
+    opacity: 0.92;
+    font-size: 0.95rem;
+}
+
+.nav-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.nav-btn {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 8px;
+    padding: 0.55rem 0.95rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.nav-btn.active {
+    background-color: #ffffff;
+    color: #134e5e;
+    border-color: #ffffff;
+}
+
+/* Conteneur principal et gestion des pages */
+.container {
+    max-width: 1020px;
+    margin: 1.75rem auto;
+    padding: 0 1rem 3rem;
+}
+
+.page {
+    display: none;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.page.active {
+    display: flex;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.card h2 {
+    color: #134e5e;
+    font-size: 1.25rem;
+    margin-bottom: 0.9rem;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #075985;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.22rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.65rem;
+}
+
+.tag-dark {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+/* Page 1 : Cartes Musée & Questions */
+.hero-card {
+    background: linear-gradient(120deg, #ffffff, #f0f9ff);
+    border: 1px solid #bae6fd;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+.hero-card h2 {
+    color: #0f172a;
+    font-size: 1.45rem;
+    margin-bottom: 0.35rem;
+}
+
+.hero-card p {
+    color: #475569;
+}
+
+.qa-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1rem;
+}
+
+.qa-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #195f73;
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.qa-card-accent {
+    border-top-color: #d97706;
+    background-color: #fffbeb;
+}
+
+.qa-num {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: #195f73;
+    letter-spacing: 0.06em;
+}
+
+.qa-card h3 {
+    font-size: 1.02rem;
+    color: #0f172a;
+}
+
+.qa-card p {
+    font-size: 0.94rem;
+    color: #334155;
+}
+
+.page-footer-cta {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0.25rem;
+}
+
+/* Page 2 : Histoire & Fiche Jury */
+.story-card {
+    border-left: 5px solid #195f73;
+}
+
+.story-text {
+    font-size: 1.02rem;
+    color: #1e293b;
+}
+
+.jury-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 0.95rem;
+    margin-top: 0.5rem;
+}
+
+.jury-item {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+}
+
+.jury-item h3 {
+    font-size: 0.98rem;
+    color: #134e5e;
+    margin-bottom: 0.35rem;
+}
+
+.jury-item p {
+    font-size: 0.92rem;
+    color: #334155;
+}
+
+.cta-box {
+    margin-top: 1.4rem;
+    padding: 1.15rem 1.25rem;
+    background-color: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.cta-box p {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.btn-cta,
+.btn-secondary {
+    background-color: #195f73;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1.25rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-cta:hover,
+.btn-secondary:hover {
+    background-color: #114453;
+    transform: translateY(-1px);
+}
+
+/* Page 3 : Contrôles, Alertes ⚠️ & Indicateurs */
+.alert-banner {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.2rem;
+    border-radius: 10px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    border: 2px solid transparent;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
+}
+
+.alert-icon {
+    font-size: 1.35rem;
+    line-height: 1;
+}
+
+.alert-normal {
+    background-color: #ecfdf5;
+    color: #065f46;
+    border-color: #34d399;
+}
+
+.alert-sandstorm {
+    background-color: #fef3c7;
+    color: #78350f;
+    border-color: #f59e0b;
+}
+
+.alert-lowbat {
+    background-color: #fee2e2;
+    color: #7f1d1d;
+    border-color: #ef4444;
+}
+
+.alert-both {
+    background-color: #ffe4e6;
+    color: #881337;
+    border-color: #e11d48;
+}
+
+.btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 0.85rem;
+}
+
+.controls button {
+    background-color: #195f73;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 0.6rem 1rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.controls button:hover {
+    background-color: #124656;
+}
+
+.controls button.active-alert {
+    background-color: #b45309;
+}
+
+.controls button.active-alert:hover {
+    background-color: #92400e;
+}
+
+.status-line {
+    font-size: 0.95rem;
+    color: #475569;
+}
+
+.hint-line {
+    margin-top: 0.45rem;
+    font-size: 0.86rem;
+    color: #64748b;
+}
+
+.grid-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 0.95rem;
+}
+
+.metric {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    transition: all 0.2s ease;
+}
+
+.metric .label {
+    font-size: 0.86rem;
+    color: #64748b;
+}
+
+.metric strong {
+    font-size: 1.3rem;
+    color: #0f172a;
+}
+
+.metric-warn {
+    background-color: #fef3c7;
+    border: 2px solid #f59e0b;
+}
+
+.metric-danger {
+    background-color: #fee2e2;
+    border: 2px solid #ef4444;
+}
+
+@media (max-width: 640px) {
+    .site-header h1 {
+        font-size: 1.55rem;
+    }
+
+    .cta-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

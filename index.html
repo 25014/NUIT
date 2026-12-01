@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAHEL-1 — Jumeau numérique (2046)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <div>
+                <h1>SAHEL-1</h1>
+                <p class="subtitle">Station autonome de 2046 — Sahel / Mauritanie (Jumeau numérique)</p>
+            </div>
+
+            <nav class="nav-tabs" aria-label="Navigation des pages">
+                <button class="nav-btn active" type="button" data-page="page-musee">
+                    1. Musée &amp; Questions
+                </button>
+                <button class="nav-btn" type="button" data-page="page-histoire-jury">
+                    2. Histoire &amp; Jury
+                </button>
+                <button class="nav-btn" type="button" data-page="page-simulation">
+                    3. Simulation
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- =====================================================
+             PAGE 1 : Musée & Questions-Réponses (Partie 3)
+             ===================================================== -->
+        <section id="page-musee" class="page active">
+            <div class="hero-card">
+                <span class="tag">Espace Musée — Découverte</span>
+                <h2>Bienvenue dans l'espace SAHEL-1</h2>
+                <p>
+                    Explorez les questions clés pour comprendre comment une station autonome de 2046 extrait l'eau de
+                    l'air dans le Sahel.
+                </p>
+            </div>
+
+            <div class="qa-grid">
+                <article class="qa-card">
+                    <span class="qa-num">01</span>
+                    <h3>Panneau d'accueil — Qu'est-ce que SAHEL-1 ?</h3>
+                    <p>
+                        Une station futuriste (2046) qui produit de l'eau à partir de l'air ambiant dans le Sahel,
+                        pensée pour soutenir les communautés locales de manière autonome.
+                    </p>
+                </article>
+
+                <article class="qa-card">
+                    <span class="qa-num">02</span>
+                    <h3>Panneau cycle jour / nuit — Comment elle fonctionne ?</h3>
+                    <p>
+                        Le jour, l'énergie solaire recharge la batterie. La nuit, la fraîcheur fait monter l'humidité et
+                        la station utilise son énergie stockée pour extraire l'eau de l'air.
+                    </p>
+                </article>
+
+                <article class="qa-card">
+                    <span class="qa-num">03</span>
+                    <h3>Panneau impact — De l'eau pour les habitants ?</h3>
+                    <p>
+                        L'eau produite chaque jour est suivie en litres et traduite en nombre de personnes pouvant
+                        recevoir une part quotidienne simple (par exemple un verre de <strong>0,25 L</strong>).
+                    </p>
+                </article>
+
+                <article class="qa-card qa-card-accent">
+                    <span class="qa-num">04</span>
+                    <h3>Panneau limites — Est-ce un système réel ou un jumeau numérique ?</h3>
+                    <p>
+                        Ce que vous voyez ici est une simulation numérique : les mesures et les alertes (comme une
+                        tempête de sable ou une batterie faible) sont calculées par un modèle logiciel, sans capteurs
+                        physiques ni base de données.
+                    </p>
+                </article>
+            </div>
+
+            <div class="page-footer-cta">
+                <button type="button" class="btn-secondary" data-go-page="page-histoire-jury">
+                    Lire l'histoire &amp; la fiche jury →
+                </button>
+            </div>
+        </section>
+
+        <!-- =====================================================
+             PAGE 2 : Histoire du projet + Fiche Jury (Partie 4) + CTA
+             ===================================================== -->
+        <section id="page-histoire-jury" class="page">
+            <article class="card story-card">
+                <span class="tag">Histoire du projet — 2046</span>
+                <h2>L'histoire de SAHEL-1</h2>
+                <p class="story-text">
+                    En <strong>2046</strong>, au cœur du Sahel et en Mauritanie, face à la raréfaction des ressources en
+                    eau, est née <strong>SAHEL-1</strong> : une station autonome imaginée pour capter l'humidité de
+                    l'air et la transformer en eau potable. Fonctionnant selon le rythme du jour et de la nuit, elle se
+                    recharge au soleil le jour et extrait l'eau surtout la nuit, lorsque l'humidité est plus élevée.
+                </p>
+            </article>
+
+            <article class="card">
+                <span class="tag tag-dark">Partie 4 — Fiche technique pour le jury</span>
+                <h2>Fiche technique pour le jury</h2>
+
+                <div class="jury-grid">
+                    <div class="jury-item">
+                        <h3>Principe du projet</h3>
+                        <p>
+                            <strong>SAHEL-1</strong> est un jumeau numérique simulé d'une station autonome de
+                            <strong>2046</strong> au Sahel / en Mauritanie, conçue pour extraire l'eau de l'humidité de
+                            l'air selon le cycle jour/nuit.
+                        </p>
+                    </div>
+
+                    <div class="jury-item">
+                        <h3>Indicateurs affichés</h3>
+                        <p>
+                            Humidité (%), température (°C), rayonnement solaire (W/m²), batterie (%), litres produits
+                            par jour (L) et nombre de personnes approvisionnées.
+                        </p>
+                    </div>
+
+                    <div class="jury-item">
+                        <h3>Dynamique</h3>
+                        <p>
+                            Mise à jour régulière avec une légère fluctuation, un cycle jour/nuit (recharge solaire le
+                            jour, extraction nocturne et consommation de batterie la nuit), et le calcul du nombre de
+                            personnes à partir des litres journaliers sur la base d'un verre de 0,25 L.
+                        </p>
+                    </div>
+
+                    <div class="jury-item">
+                        <h3>Deux anomalies simples</h3>
+                        <p>
+                            <strong>Tempête de sable</strong> (baisse temporaire du rayonnement solaire et de la
+                            production) et <strong>batterie faible</strong> (réduction temporaire de la production).
+                        </p>
+                    </div>
+
+                    <div class="jury-item">
+                        <h3>Simulation logicielle</h3>
+                        <p>
+                            Toutes les valeurs et alertes sont générées par un modèle de simulation dans l'application,
+                            sans capteurs physiques connectés ni base de données externe.
+                        </p>
+                    </div>
+
+                    <div class="jury-item">
+                        <h3>Limites</h3>
+                        <p>
+                            Le modèle représente un comportement logique et interactif à des fins de démonstration ; il
+                            ne constitue pas une mesure physique réelle.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="cta-box">
+                    <p>Envie d'observer le comportement du système en direct selon le cycle et les alertes ?</p>
+                    <button type="button" class="btn-cta" data-go-page="page-simulation">
+                        Découvrir les variations
+                    </button>
+                </div>
+            </article>
+        </section>
+
+        <!-- =====================================================
+             PAGE 3 : Simulation en direct & Alertes visibles
+             ===================================================== -->
+        <section id="page-simulation" class="page">
+            <div id="alert-banner" class="alert-banner alert-normal" role="alert">
+                <span class="alert-icon">ℹ️</span>
+                <span id="alert-text">
+                    TÉLÉMÉTRIE ACTIVE : Fonctionnement nominal — Flux de mesures en temps réel (Jour / Nuit).
+                </span>
+            </div>
+
+            <section class="card controls">
+                <h2>Contrôles de simulation</h2>
+                <div class="btn-group">
+                    <button id="btn-auto-time" type="button">Auto (Heure système)</button>
+                    <button id="btn-cycle" type="button">Cycle : Jour / Nuit</button>
+                    <button id="btn-fullbat" type="button">Batterie pleine (100 %)</button>
+                    <button id="btn-lowbat" type="button">Batterie faible : OFF</button>
+                    <button id="btn-sandstorm" type="button">Tempête de sable : OFF</button>
+                    <button id="btn-step" type="button">Actualiser maintenant</button>
+                </div>
+                <p class="status-line">
+                    Heure système : <strong id="clock-label">--:--:--</strong> |
+                    Mode : <strong id="mode-label">Auto (Heure)</strong> |
+                    Phase actuelle : <strong id="phase-label">Jour</strong> |
+                    État : <strong id="state-label">Normal</strong>
+                </p>
+                <p class="hint-line">
+                    Astuce jury : utilisez <strong>Auto (Heure système)</strong> pour suivre l'heure du modèle,
+                    <strong>Cycle : Jour / Nuit</strong> pour passer du jour à la nuit, <strong>Batterie pleine (100
+                        %)</strong> pour recharger, ou <strong>Batterie faible</strong> / <strong>Tempête de
+                        sable</strong> pour tester les alertes.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Indicateurs en direct</h2>
+                <div class="grid-metrics">
+                    <div class="metric">
+                        <span class="label">Humidité</span>
+                        <strong id="val-humidity">-- %</strong>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Température</span>
+                        <strong id="val-temp">-- °C</strong>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Rayonnement solaire</span>
+                        <strong id="val-solar">-- W/m²</strong>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Batterie</span>
+                        <strong id="val-battery">-- %</strong>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Production journalière</span>
+                        <strong id="val-liters">-- L/jour</strong>
+                    </div>
+                    <div class="metric">
+                        <span class="label">Personnes (0,25 L/pers.)</span>
+                        <strong id="val-people">-- pers.</strong>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <script src="simulation.js"></script>
+</body>
+
+</html>
