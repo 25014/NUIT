@@ -9,28 +9,31 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+
     <header class="site-header">
         <div class="header-inner">
             <div>
-                <h1>SAHEL-1</h1>
+                <h1><span class="brand-mark" aria-hidden="true"></span>SAHEL-1</h1>
                 <p class="subtitle">Station autonome de 2046 — Sahel / Mauritanie (Jumeau numérique)</p>
             </div>
 
             <nav class="nav-tabs" aria-label="Navigation des pages">
-                <button class="nav-btn active" type="button" data-page="page-musee">
+                <button class="nav-btn active" type="button" data-page="page-musee" aria-controls="page-musee"
+                    aria-current="page">
                     1. Musée &amp; Questions
                 </button>
-                <button class="nav-btn" type="button" data-page="page-histoire-jury">
+                <button class="nav-btn" type="button" data-page="page-histoire-jury" aria-controls="page-histoire-jury">
                     2. Histoire &amp; Jury
                 </button>
-                <button class="nav-btn" type="button" data-page="page-simulation">
+                <button class="nav-btn" type="button" data-page="page-simulation" aria-controls="page-simulation">
                     3. Simulation
                 </button>
             </nav>
         </div>
     </header>
 
-    <main class="container">
+    <main id="main-content" class="container">
         <!-- =====================================================
              PAGE 1 : Musée & Questions-Réponses (Partie 3)
              ===================================================== -->
@@ -174,7 +177,7 @@
              PAGE 3 : Simulation en direct & Alertes visibles
              ===================================================== -->
         <section id="page-simulation" class="page">
-            <div id="alert-banner" class="alert-banner alert-normal" role="alert">
+            <div id="alert-banner" class="alert-banner alert-normal" role="alert" aria-live="assertive">
                 <span class="alert-icon">ℹ️</span>
                 <span id="alert-text">
                     TÉLÉMÉTRIE ACTIVE : Fonctionnement nominal — Flux de mesures en temps réel (Jour / Nuit).
@@ -191,7 +194,7 @@
                     <button id="btn-sandstorm" type="button">Tempête de sable : OFF</button>
                     <button id="btn-step" type="button">Actualiser maintenant</button>
                 </div>
-                <p class="status-line">
+                <p class="status-line" aria-live="polite">
                     Heure système : <strong id="clock-label">--:--:--</strong> |
                     Mode : <strong id="mode-label">Auto (Heure)</strong> |
                     Phase actuelle : <strong id="phase-label">Jour</strong> |
